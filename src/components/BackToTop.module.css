@@ -1,0 +1,42 @@
+.button {
+  position: fixed;
+  bottom: 24px;
+  right: 96px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 997;
+  cursor: pointer;
+  outline: none;
+  background-color: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.button:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--text-primary);
+  color: var(--color-orange);
+}
+
+.icon {
+  transition: transform 0.3s ease;
+}
+
+.button:hover .icon {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .button {
+    bottom: 16px;
+    right: 80px;
+    width: 48px;
+    height: 48px;
+  }
+}
