@@ -1,0 +1,143 @@
+/* Blog detail styling */
+
+.blogDetailPage {
+  padding: 80px 0;
+  background-color: var(--bg-primary);
+}
+
+.backBtn {
+  font-family: var(--font-ui);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 40px;
+  transition: var(--transition-fast);
+}
+
+.backBtn:hover {
+  color: var(--text-primary);
+  transform: translateX(-4px);
+}
+
+.header {
+  max-width: 800px;
+  margin: 0 auto 48px auto;
+  text-align: center;
+}
+
+.category {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-orange);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+}
+
+.meta {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  color: var(--text-secondary);
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.coverImageWrapper {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  margin-bottom: 60px;
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto 60px auto;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.content p {
+  margin-bottom: 24px;
+}
+
+.authorSection {
+  max-width: 800px;
+  margin: 60px auto 0 auto;
+  border-top: 1px solid var(--border-color);
+  padding-top: 40px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.avatarWrapper {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+}
+
+.authorDetails {
+  display: flex;
+  flex-direction: column;
+}
+
+.authorName {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.authorBio {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 1024px) {
+  .title {
+    font-size: 38px;
+  }
+
+  .coverImageWrapper {
+    height: 380px;
+  }
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 30px;
+  }
+
+  .coverImageWrapper {
+    height: 280px;
+  }
+
+  .authorSection {
+    flex-direction: column;
+    text-align: center;
+  }
+}
